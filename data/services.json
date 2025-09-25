@@ -1,0 +1,282 @@
+[
+  {
+    "id": "clean-shave",
+    "name": "Clean Shave",
+    "blurb": "Ultimate smooth shave by expert barbers using premium products.",
+    "duration": "30 min",
+    "price": 800,
+    "paymentType": "Pay on delivery",
+    "image": "https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Barbershop"
+  },
+  {
+    "id": "haircut-styling",
+    "name": "Haircut & Styling",
+    "blurb": "Modern cuts and styling for all hair types with professional finishing.",
+    "duration": "45 min",
+    "price": 1200,
+    "paymentType": "Pay on delivery",
+    "image": "https://images.pexels.com/photos/3998365/pexels-photo-3998365.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Barbershop"
+  },
+  {
+    "id": "beard-trimming",
+    "name": "Beard Trimming & Shaping",
+    "blurb": "Professional beard maintenance and shaping to enhance your look.",
+    "duration": "25 min",
+    "price": 600,
+    "paymentType": "Pay on delivery",
+    "image": "https://images.pexels.com/photos/1319460/pexels-photo-1319460.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Barbershop"
+  },
+  {
+    "id": "hair-washing",
+    "name": "Hair Washing & Treatment",
+    "blurb": "Professional hair care and conditioning with premium products.",
+    "duration": "30 min",
+    "price": 800,
+    "paymentType": "Pay on delivery",
+    "image": "https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Hairdressing"
+  },
+  {
+    "id": "hair-coloring",
+    "name": "Hair Coloring & Highlights",
+    "blurb": "Professional hair coloring services with high-quality products.",
+    "duration": "120 min",
+    "price": 4500,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3065171/pexels-photo-3065171.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Hairdressing"
+  },
+  {
+    "id": "hair-styling",
+    "name": "Special Occasion Hair Styling",
+    "blurb": "Elegant styling for weddings, events, and special occasions.",
+    "duration": "90 min",
+    "price": 3000,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Hairdressing"
+  },
+  {
+    "id": "gel-application",
+    "name": "Gel Application",
+    "blurb": "Perfectly polished nails for every occasion with long-lasting gel.",
+    "duration": "30 min",
+    "price": 1000,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Nails"
+  },
+  {
+    "id": "manicure",
+    "name": "Classic Manicure",
+    "blurb": "Complete nail care and beautification with cuticle treatment.",
+    "duration": "45 min",
+    "price": 1500,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Nails"
+  },
+  {
+    "id": "pedicure",
+    "name": "Classic Pedicure",
+    "blurb": "Relaxing foot care and nail treatment with massage.",
+    "duration": "60 min",
+    "price": 2000,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Nails"
+  },
+  {
+    "id": "nail-art",
+    "name": "Nail Art & Design",
+    "blurb": "Creative nail designs and artwork for unique expression.",
+    "duration": "60 min",
+    "price": 2500,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Nails"
+  },
+  {
+    "id": "microblading",
+    "name": "Microblading",
+    "blurb": "Semi-permanent eyebrow enhancement for natural-looking brows.",
+    "duration": "120 min",
+    "price": 8000,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997660/pexels-photo-3997660.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Microblading"
+  },
+  {
+    "id": "eyebrow-shaping",
+    "name": "Eyebrow Shaping & Tinting",
+    "blurb": "Professional eyebrow shaping and tinting for defined brows.",
+    "duration": "45 min",
+    "price": 1500,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997660/pexels-photo-3997660.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Microblading"
+  },
+  {
+    "id": "eyelash-extensions",
+    "name": "Eyelash Extensions",
+    "blurb": "Beautiful, long-lasting lash extensions for dramatic eyes.",
+    "duration": "90 min",
+    "price": 4000,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997660/pexels-photo-3997660.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Eyelash Extensions"
+  },
+  {
+    "id": "lash-lift",
+    "name": "Lash Lift & Tint",
+    "blurb": "Natural lash enhancement with lifting and tinting treatment.",
+    "duration": "60 min",
+    "price": 2500,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997660/pexels-photo-3997660.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Eyelash Extensions"
+  },
+  {
+    "id": "wig-installation",
+    "name": "Wig Installation & Styling",
+    "blurb": "Professional wig fitting, installation, and styling services.",
+    "duration": "120 min",
+    "price": 5000,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3065171/pexels-photo-3065171.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Wigging"
+  },
+  {
+    "id": "wig-maintenance",
+    "name": "Wig Maintenance & Care",
+    "blurb": "Professional wig cleaning, styling, and maintenance services.",
+    "duration": "60 min",
+    "price": 2000,
+    "paymentType": "Pay on delivery",
+    "image": "https://images.pexels.com/photos/3065171/pexels-photo-3065171.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Wigging"
+  },
+  {
+    "id": "deep-cleansing-facial",
+    "name": "Deep Cleansing Facial",
+    "blurb": "Purifying facial treatment for clear, healthy skin.",
+    "duration": "60 min",
+    "price": 2500,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Facials"
+  },
+  {
+    "id": "anti-aging-facial",
+    "name": "Anti-Aging Facial",
+    "blurb": "Advanced facial treatment to reduce signs of aging and restore youthful glow.",
+    "duration": "75 min",
+    "price": 3500,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Facials"
+  },
+  {
+    "id": "hydrating-facial",
+    "name": "Hydrating Facial",
+    "blurb": "Moisture-boosting facial for dry and dehydrated skin.",
+    "duration": "60 min",
+    "price": 2800,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Facials"
+  },
+  {
+    "id": "body-waxing",
+    "name": "Body Waxing",
+    "blurb": "Professional hair removal services for smooth, hair-free skin.",
+    "duration": "45 min",
+    "price": 2000,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Waxing"
+  },
+  {
+    "id": "facial-waxing",
+    "name": "Facial Waxing",
+    "blurb": "Gentle hair removal for eyebrows, upper lip, and facial areas.",
+    "duration": "30 min",
+    "price": 1200,
+    "paymentType": "Pay on delivery",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Waxing"
+  },
+  {
+    "id": "relaxation-massage",
+    "name": "Relaxation Massage",
+    "blurb": "Therapeutic full-body massage to relieve stress and tension.",
+    "duration": "60 min",
+    "price": 3000,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Massage"
+  },
+  {
+    "id": "deep-tissue-massage",
+    "name": "Deep Tissue Massage",
+    "blurb": "Intensive massage therapy for muscle relief and pain management.",
+    "duration": "75 min",
+    "price": 4000,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Massage"
+  },
+  {
+    "id": "hot-stone-massage",
+    "name": "Hot Stone Massage",
+    "blurb": "Luxurious massage using heated stones for deep relaxation.",
+    "duration": "90 min",
+    "price": 5000,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Massage"
+  },
+  {
+    "id": "dreadlocks-maintenance",
+    "name": "Dreadlocks Maintenance",
+    "blurb": "Professional dreadlock care, tightening, and styling.",
+    "duration": "90 min",
+    "price": 2500,
+    "paymentType": "Pay on delivery",
+    "image": "https://images.pexels.com/photos/1581384/pexels-photo-1581384.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Dreadlocks"
+  },
+  {
+    "id": "dreadlocks-installation",
+    "name": "Dreadlocks Installation",
+    "blurb": "Professional dreadlock creation and initial styling.",
+    "duration": "240 min",
+    "price": 6000,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/1581384/pexels-photo-1581384.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Dreadlocks"
+  },
+  {
+    "id": "steam-treatment",
+    "name": "Steam Treatment",
+    "blurb": "Relaxing steam therapy for skin rejuvenation and detox.",
+    "duration": "30 min",
+    "price": 1500,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Steaming"
+  },
+  {
+    "id": "aromatherapy-steam",
+    "name": "Aromatherapy Steam",
+    "blurb": "Therapeutic steam treatment with essential oils for relaxation.",
+    "duration": "45 min",
+    "price": 2000,
+    "paymentType": "50% deposit",
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "category": "Steaming"
+  }
+]

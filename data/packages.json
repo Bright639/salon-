@@ -1,0 +1,133 @@
+[
+  {
+    "id": "clean-chic-beautiful",
+    "title": "Clean Chic & Beautiful",
+    "description": "Complete makeover package for the modern woman seeking elegance and style",
+    "includes": [
+      "Professional hair styling and treatment",
+      "Classic manicure with gel application",
+      "Relaxing pedicure with foot massage",
+      "Deep cleansing facial treatment",
+      "Complimentary refreshments"
+    ],
+    "price": 8000,
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "duration": "4 hours",
+    "paymentType": "50% deposit"
+  },
+  {
+    "id": "monsieur-maketh",
+    "title": "Monsieur Maketh",
+    "description": "Premium grooming package for the distinguished gentleman who values quality",
+    "includes": [
+      "Professional haircut and styling",
+      "Traditional wet shave experience",
+      "Beard trimming and shaping",
+      "Relaxing facial treatment",
+      "Hair washing and conditioning"
+    ],
+    "price": 5000,
+    "image": "https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "duration": "2.5 hours",
+    "paymentType": "50% deposit"
+  },
+  {
+    "id": "serenity-supreme",
+    "title": "Serenity Supreme",
+    "description": "Ultimate relaxation and wellness experience for complete rejuvenation",
+    "includes": [
+      "90-minute full body relaxation massage",
+      "Anti-aging facial with premium products",
+      "Aromatherapy steam treatment",
+      "Classic manicure and pedicure",
+      "Hot stone therapy session",
+      "Healthy spa refreshments"
+    ],
+    "price": 12000,
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "duration": "5 hours",
+    "paymentType": "50% deposit"
+  },
+  {
+    "id": "shimmie-shine",
+    "title": "Shimmie & Shine",
+    "description": "Glamorous nail and beauty package for those who love to sparkle",
+    "includes": [
+      "Gel manicure with premium polish",
+      "Luxury pedicure with spa treatment",
+      "Creative nail art design",
+      "Hand and foot exfoliation",
+      "Moisturizing hand and foot massage"
+    ],
+    "price": 6000,
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "duration": "3 hours",
+    "paymentType": "50% deposit"
+  },
+  {
+    "id": "butterfly-belly",
+    "title": "Butterfly for My Belly",
+    "description": "Special pampering package designed for expecting mothers and new moms",
+    "includes": [
+      "Gentle prenatal massage (safe for pregnancy)",
+      "Hydrating facial with sensitive skin products",
+      "Relaxing manicure and pedicure",
+      "Stress-relief aromatherapy session",
+      "Comfortable positioning and extra care"
+    ],
+    "price": 7500,
+    "image": "https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "duration": "3.5 hours",
+    "paymentType": "50% deposit"
+  },
+  {
+    "id": "bridal-bliss",
+    "title": "Bridal Bliss",
+    "description": "Complete bridal beauty package for your special day",
+    "includes": [
+      "Bridal hair styling and updo",
+      "Professional makeup application",
+      "Manicure and pedicure",
+      "Facial treatment (1 week before)",
+      "Trial session included",
+      "Touch-up kit"
+    ],
+    "price": 15000,
+    "image": "https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "duration": "6 hours",
+    "paymentType": "50% deposit"
+  },
+  {
+    "id": "mens-executive",
+    "title": "Men's Executive",
+    "description": "Professional grooming package for the business executive",
+    "includes": [
+      "Executive haircut and styling",
+      "Precision beard trimming",
+      "Professional shave",
+      "Facial cleansing treatment",
+      "Eyebrow trimming",
+      "Scalp massage"
+    ],
+    "price": 4000,
+    "image": "https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "duration": "2 hours",
+    "paymentType": "50% deposit"
+  },
+  {
+    "id": "lash-luxury",
+    "title": "Lash Luxury",
+    "description": "Complete eye enhancement package for stunning lashes and brows",
+    "includes": [
+      "Full set eyelash extensions",
+      "Eyebrow microblading",
+      "Lash lift and tint",
+      "Eyebrow shaping and tinting",
+      "Eye area facial treatment"
+    ],
+    "price": 10000,
+    "image": "https://images.pexels.com/photos/3997660/pexels-photo-3997660.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "duration": "4 hours",
+    "paymentType": "50% deposit"
+  }
+]
